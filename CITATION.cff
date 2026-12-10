@@ -8,6 +8,14 @@ authors:
     affiliation: Independent Researcher
 version: "1.0.0"
 date-released: "2026-12-10"
+doi: "10.5281/zenodo.25037381"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25037381"
+    description: "Version v1.0.0 archived snapshot on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25037380"
+    description: "Concept DOI representing all versions on Zenodo"
 license: MIT
 repository-code: "https://github.com/Ryze-ai/gaia-dr4-allsky-variable-discovery"
 abstract: >-

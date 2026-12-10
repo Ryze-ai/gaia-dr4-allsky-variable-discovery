@@ -1,5 +1,6 @@
 # Gaia DR4 All-Sky Variable Star & Dust Dipper Discovery Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25037381.svg)](https://doi.org/10.5281/zenodo.25037381)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776ab.svg)](requirements.txt)
 [![Data: ESA Gaia DR4](https://img.shields.io/badge/Data-ESA%20Gaia%20DR4%20(1%2C788%20Regions)-0f766e.svg)](results/allsky_dr4/allsky_gold_uncataloged_discoveries.csv)
@@ -105,6 +106,23 @@ python allsky_pipeline/stage4_figures_and_audit.py
 ```
 
 ---
+
+## Citation
+
+If you use this pipeline, the 57-star all-sky discovery catalog, or the archival datasets in your research, please cite the Zenodo release (**DOI: [`10.5281/zenodo.25037381`](https://doi.org/10.5281/zenodo.25037381)**; Concept DOI for all versions: [`10.5281/zenodo.25037380`](https://doi.org/10.5281/zenodo.25037380)):
+
+```bibtex
+@software{xu_2026_gaia_dr4_allsky,
+  author       = {Xu, Ruizhe},
+  title        = {{Gaia DR4 All-Sky Variable Star \& Dust Dipper Discovery Pipeline}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25037381},
+  url          = {https://doi.org/10.5281/zenodo.25037381}
+}
+```
 
 ## Acknowledgments & Data Citations
 
