@@ -1,0 +1,48 @@
+% Companion LaTeX Data Tables for Gaia DR4 104561395433708544 (ZTF18acakklx)
+% Note: RNAAS permits only ONE figure OR ONE table per Research Note (not both).
+% Use these tables for GitHub/Zenodo supplementary documentation, ApJL/MNRAS follow-up,
+% or swap in place of Figure 1 if preferred.
+
+\begin{deluxetable*}{lll}
+\tablecaption{Astrometric, Photometric, and Physical Summary of Gaia DR4 104561395433708544 \label{tab:properties}}
+\tablehead{
+  \colhead{Parameter} & \colhead{Value} & \colhead{Source / Notes}
+}
+\startdata
+Gaia DR4 / DR3 Source ID & 104561395433708544 & Identical ID ($\Delta\theta = 0.06''$) \\
+Cross-Identifications & ZTF18acakklx; 2MASS J02065792+2503079 & AllWISE J020657.92+250307.9; PS1 138060317413613221 \\
+ICRS Coordinates (J2000) & $02^{\rm h}06^{\rm m}57\fs93,\ +25^\circ03'08\farcs0$ & $\alpha = 31.7413877^\circ,\ \delta = +25.0522187^\circ$ \\
+Galactic Coordinates $(l, b)$ & $(143.83^\circ,\ -34.74^\circ)$ & High latitude; $0$ SIMBAD sources within $167''$ \\
+Parallax $\varpi$ & $0.7248 \pm 0.0397\,$mas ($\mathrm{SNR} = 18.3$) & $d = 1380 \pm 76\,$pc; $z = -786\,$pc \\
+Proper Motion $(\mu_\alpha^*, \mu_\delta)$ & $(+6.835 \pm 0.023,\ +4.204 \pm 0.021)\,$mas\,yr$^{-1}$ & $v_{\mathrm{tan}} = 52.5\,$km\,s$^{-1}$ (old/thick disk) \\
+Astrometric Quality & $\mathrm{RUWE} = 0.977$, $\epsilon_i = 0.000$ & Single isolated PSF; \texttt{ipd\_frac\_multi\_peak} $= 0$ \\
+Gaia DR4 Quiescent / Min $G$ & $16.407$ (2014--15) / $17.093$ (MJD 58101.85) & $\Delta G_{\max} = +0.687\,$mag ($47\%$ drop); $M_{10\%} = +1.38$ \\
+ZTF Clean (\texttt{field}$=604$) Med./Min & $zg = 17.393$ ($17.717$); $zr = 16.270$ ($16.472$) & $zi = 15.887$ ($16.093$); $N = 1401$ (2023--24 base) \\
+PS1 DR2 Mean ($g, r, i, z, y$) & $17.314, 16.357, 15.958, 15.774, 15.643$ & AB mag; 3 apparent PS1 dips rejected as clouds/gap \\
+2MASS ($J, H, K_s$) & $14.576 \pm 0.032,\ 13.945 \pm 0.042,\ 13.859 \pm 0.047$ & Quality \texttt{AAA}; photospheric $\mathrm{H}^-$ bump \\
+AllWISE ($W1, W2, W3, W4$) & $13.798 \pm 0.026,\ 13.877 \pm 0.042,\ >11.70,\ >8.57$ & $W1-W2 = -0.079 \pm 0.049$; forced unWISE $\mathrm{SNR}_{W3,W4}<0.8$ \\
+Dust Extinction Vector (ODR) & $\Delta\mathrm{BP}/\Delta\mathrm{RP} = 1.622 \pm 0.054$; $\Delta g/\Delta r = 1.35 \pm 0.08$ & $R_G = 1.97 \pm 0.15$ ($11.4\sigma$ from grey; ISM $= 1.97$) \\
+Secular Dust Veil (Ensemble) & $+0.019\text{--}0.023\,$mag ($zr$, 2018 vs.\ 2023--24) & $12\text{--}22\sigma$ vs.\ 5-star ensemble; Gaia $+0.021\,$mag (Comp1 $<0.001$) \\
+Galactic Foreground $A_V$ & $0.366\,$mag (SandF11); $0.471\,$mag (15 neighbors) & $T_{\rm eff} \approx 4424\,$K, $R_{\rm eff} \approx 1.33\,R_\odot$, $M_{G,0} = +5.44$ \\
+\enddata
+\end{deluxetable*}
+
+\begin{deluxetable*}{lcccll}
+\tablecaption{Catalog of Verified Optical Fading Episodes of Gaia DR4 104561395433708544 (2016--2022) \label{tab:events}}
+\tablehead{
+  \colhead{UTC Date(s)} & \colhead{Peak MJD} & \colhead{Span (d)} & \colhead{$N_{\rm obs}$} & \colhead{Peak Depth ($\Delta$mag)} & \colhead{Survey \& Control Check}
+}
+\startdata
+2016 Feb 05 & 57423.34 & \nodata & 1 & $\Delta G = +0.116$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.101, \Delta\mathrm{RP}=+0.089$) \\
+2016 Feb 28 & 57446.83 & 0.07 & 2 & $\Delta G = +0.258$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.354, \Delta\mathrm{RP}=+0.194$) \\
+2017 Jan 18 & 57771.65 & 0.07 & 2 & $\Delta G = +0.155$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.176, \Delta\mathrm{RP}=+0.127$) \\
+2017 Feb 19--Mar 09 & 57803.26 & 17.75 & 4 & $\Delta G = +0.098$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.138, \Delta\mathrm{RP}=+0.081$) \\
+2017 Dec 14--22 & 58101.85 & 8.33 & 7 & $\Delta G = +0.687$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.892, \Delta\mathrm{RP}=+0.554$; $\ge 9\,$d) \\
+2018 Mar 08--15 & 58185.80 & 6.83 & 10 & $\Delta G = +0.168$ & Gaia DR4 ($\Delta\mathrm{BP}=+0.244, \Delta\mathrm{RP}=+0.121$; $\ge 7\,$d) \\
+2018 Jun 27--Jul 04 & 58303.45 & 3.05 & 4 & $\Delta g = +0.126,\ \Delta r = +0.084$ & ZTF f604 (\texttt{catflags}$=0$; Comp1 med $+0.020$) \\
+2018 Oct 06 & 58397.37 & 0.09 & 3 & $\Delta g = +0.324,\ \Delta r = +0.202,\ \Delta i = +0.206$ & ZTF f604 3-band (Comp1 max $|\Delta m| = 0.016$) \\
+2018 Oct 31--Nov 10 & 58428.22 & 8.96 & 9 & $\Delta g = +0.157,\ \Delta r = +0.104,\ \Delta i = +0.141$ & ZTF f604 10-day (f1600 confirms $\Delta g=+0.222$ at 58426.34) \\
+2022 Mar 02 & 59640.16 & 0.01 & 2 & $\Delta g = +0.213,\ \Delta r = +0.195$ & ZTF f604 2-band (Comp1 max $|\Delta m| = 0.013$) \\
+\enddata
+\tablecomments{Gaia $\Delta G, \Delta\mathrm{BP}, \Delta\mathrm{RP}$ depths are referenced to the quiescent 2014--2015 pre-storm baseline ($G_0 = 16.407$). ZTF depths are from homogeneous \texttt{field} $= 604$ (\texttt{catflags} $= 0$) referenced to clean 2023--2024 quiescent baselines ($zg=17.393, zr=16.270, zi=15.887$). Comp1 is Gaia DR4 104561429793447424 ($104''$ away) matched on identical exposures.}
+\end{deluxetable*}

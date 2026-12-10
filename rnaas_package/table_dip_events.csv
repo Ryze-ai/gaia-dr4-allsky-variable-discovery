@@ -1,0 +1,11 @@
+event_id,utc_dates,peak_mjd,peak_jd,span_days,n_obs,survey,peak_band,peak_dmag,secondary_bands,comp1_max_abs_dmag,notes
+1,2016-02-05,57423.34,2457423.84,0.00,1,Gaia_DR4,G,0.116,dBP=+0.101; dRP=+0.089,,Storm onset (ref: 2014-15 G0=16.407)
+2,2016-02-28,57446.83,2457447.33,0.07,2,Gaia_DR4,G,0.258,dBP=+0.354; dRP=+0.194,,23.5d after Ep1; k=-2 of 326.9d track
+3,2017-01-18,57771.65,2457772.15,0.07,2,Gaia_DR4,G,0.155,dBP=+0.176; dRP=+0.127,,k=-1 of 326.9d track
+4,2017-02-19 to 2017-03-09,57803.26,2457803.76,17.75,4,Gaia_DR4,G,0.098,dBP=+0.138; dRP=+0.081,,Extended shallow depression
+5,2017-12-14 to 2017-12-22,58101.85,2458102.35,8.33,7,Gaia_DR4,G,0.687,dBP=+0.892; dRP=+0.554,,Deepest event (47% flux drop); >=9d duration; k=0
+6,2018-03-08 to 2018-03-15,58185.80,2458186.30,6.83,10,Gaia_DR4,G,0.168,dBP=+0.244; dRP=+0.121,,>=7d duration (1 prism glitch at 58186.05 excluded)
+7,2018-06-30 to 2018-07-04,58303.45,2458303.95,3.05,4,ZTF_f604,zg,0.126,zr=+0.084,0.0357,Clean field=604 catflags=0 (ref: 2023-24 base)
+8,2018-10-06,58397.37,2458397.87,0.09,3,ZTF_f604,zg,0.324,zr=+0.202; zi=+0.206,0.0159,Simultaneous 3-band reddened dip (>12 sigma)
+9,2018-10-31 to 2018-11-10,58428.22,2458428.72,8.96,9,ZTF_f604,zg,0.157,zr=+0.104; zi=+0.141,0.0333,Resolved 10-day dip on f604; f1600 independently confirms dg=+0.222 at 58426.34; k=+1
+10,2022-03-02,59640.16,2459640.66,0.01,2,ZTF_f604,zg,0.213,zr=+0.195,0.0127,Post-quiescence recurrence before solar conjunction

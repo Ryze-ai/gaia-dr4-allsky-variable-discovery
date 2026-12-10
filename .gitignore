@@ -1,0 +1,29 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+
+# Transient all-sky pipeline checkpoints & raw intermediate dumps
+# (Regenerated automatically on demand; final verified catalogs & lightcurves are tracked)
+results/allsky_dr4/ckpt_pass1a/
+results/allsky_dr4/ckpt_pass1b/
+results/allsky_dr4/ckpt_stage3/
+results/allsky_dr4/ckpt_stage3b/
+results/allsky_dr4/allsky_pass1a_raw.csv
+results/allsky_dr4/cdn_manifest.json
+results/allsky_dr4/epoch_manifest.json
+
+# Early scratch prototype files
+chunk001_candidates.csv
+region000_planC_candidates.csv

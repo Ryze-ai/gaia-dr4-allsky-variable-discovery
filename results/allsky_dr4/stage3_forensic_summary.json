@@ -1,0 +1,43 @@
+{
+  "n_cohort_vetted": 216,
+  "tier_counts": {
+    "REJECTED_ARTIFACT_OR_CROWDED": 147,
+    "GOLD_DISCOVERY": 39,
+    "SILVER_CANDIDATE": 18,
+    "EXTRAGALACTIC_MAGELLANIC_CLOUD": 8,
+    "KNOWN_EXTERNAL_VAR_CATALOG": 2,
+    "EXTRAGALACTIC_QSO_CANDIDATE": 1,
+    "KNOWN_BENCHMARK": 1
+  },
+  "gold_total_galactic": 39,
+  "gold_high_lat": 12,
+  "gold_low_lat": 27,
+  "gold_ztf_confirmed": 24,
+  "gold_ztf_covered": 24,
+  "gold_ism_dust_reddened": 27,
+  "gold_by_track": {
+    "LOW_LAT_DIPPER": 21,
+    "SMOOTH_SECULAR_OTHER": 7,
+    "HIGH_LAT_DIPPER": 4,
+    "COLOR_ASYM_MUTATOR": 3,
+    "DEEP_STATE_SWITCH": 3,
+    "OUTBURSTER_ERUPTIVE": 1
+  },
+  "gold_by_proposed_vsx": {
+    "DIP:": 15,
+    "UXOR:/DIP:": 11,
+    "VAR": 8,
+    "DIP": 2,
+    "YSO:/ERUPT:": 2,
+    "DIP:/YSO:": 1
+  },
+  "gold_no_ir_excess_high_lat_dippers": 3,
+  "silver_total_galactic": 18,
+  "extragalactic_lmc_smc": 8,
+  "known_external_asassn_chen20": 2,
+  "rejected_artifact_or_crowded": 147,
+  "dr3_id_splits_verified": 6,
+  "target_b_odr_check": "1.6218 +/- 0.0544 (11.44 sigma)",
+  "elapsed_s": 324.5,
+  "extragalactic_qso_candidates": 1
+}

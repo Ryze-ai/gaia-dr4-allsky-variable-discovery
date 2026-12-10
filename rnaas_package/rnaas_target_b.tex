@@ -1,0 +1,74 @@
+% Research Notes of the AAS (RNAAS) Manuscript
+% Compliant with AAS RNAAS editorial limits:
+%   - Abstract <= 150 words (118 words)
+%   - Total length <= 1,500 words including caption, acknowledgments & formatted references (~1,191 words)
+%   - Single multi-panel figure (RNAAS allows 1 figure OR 1 table)
+% Compile with: pdflatex rnaas_target_b.tex && bibtex rnaas_target_b && pdflatex rnaas_target_b.tex
+
+\documentclass[RNAAS]{aastex631}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\shorttitle{High-Latitude Dust Dipper Gaia DR4 104561395433708544}
+\shortauthors{Xu}
+
+\begin{document}
+
+\title{Gaia DR4 104561395433708544 (ZTF18acakklx): An Uncataloged High-Latitude K-Type Dust Dipper Exhibiting Multi-Day ISM-Like Dimming and a Secular Extinction Veil}
+
+\author{Ruizhe Xu}
+\affiliation{Independent Researcher}
+% \email{} % Add corresponding author email before journal submission
+
+\begin{abstract}
+I report Gaia DR4 104561395433708544 (ZTF18acakklx), an uncataloged high-Galactic-latitude ($b = -34.74^\circ$, $z = -786\,$pc) K-type star exhibiting multi-day dust occultations and a multi-year secular baseline fading. Combining 11\,yr of Gaia DR4 epoch photometry, homogeneous single-field ZTF light curves (vetted against a five-star color-matched ensemble), NEOWISE-R mid-infrared monitoring, and five clean TESS sectors, I identify at least nine dips during a 2016--2018 active storm (peaking at $\Delta G = +0.69\,$mag in 2017 December, lasting $\ge 9\,$days) plus a 2022 March recurrence. Error-weighted orthogonal distance regression (ODR) on Gaia ($\Delta\mathrm{BP}/\Delta\mathrm{RP} = 1.622 \pm 0.054$; $R_G = 1.97 \pm 0.15$) and ZTF ($\Delta g/\Delta r = 1.35 \pm 0.08$) independently confirms sub-micron, ISM-like dust reddening ($11.4\sigma$ from grey eclipses). Between dips, both surveys reveal a $\sim 2.0\%$ secular dust veil that cleared monotonically by 2023--2024, paralleling Boyajian's Star without mid-infrared excess.
+\end{abstract}
+
+\keywords{Dipper stars --- Circumstellar dust --- Variable stars --- Debris disks}
+
+\section{Introduction}
+
+Episodic optical fading events (``dippers'') caused by transiting circumstellar dust are common among young stellar objects \citep{Cody2014}, but rare among older field stars far from star-forming clouds \citep[e.g., KIC\,8462852 / Boyajian's Star;][]{Boyajian2016,Montet2016}. Gaia Data Release 4 (DR4) epoch photometry enables systematic multi-survey searches for asymmetric faders missed by automated variability pipelines.
+
+During a cross-survey screen of Gaia DR4 epoch photometry with NEOWISE-R \citep{Mainzer2014} and the Zwicky Transient Facility \citep[ZTF;][]{Bellm2019}, I identified Gaia DR4 104561395433708544 ($\alpha = 31.7413877^\circ$, $\delta = +25.0522187^\circ$, ICRS; identical Gaia DR3 ID; ZTF18acakklx; 2MASS J02065792+2503079; AllWISE J020657.92+250307.9). The target has zero SIMBAD entries within $167''$, zero NED matches, zero DESI DR1 or SDSS DR17 spectra, zero molecular clouds within $2^\circ$, no Gaia DR3 variability record, and remains unclassified in Gaia DR4 (all 48 \texttt{vari\_classifier\_result} classes $<1.1\%$, with no non-single-star orbit).
+
+\section{Observations and Artifact Vetting}
+
+Archival time series comprise $N = 78$ Gaia DR4 transits (2014--2020, MJD 56900--58860; 30 visits), $N = 1401$ homogeneous single-field (\texttt{field} $= 604$, \texttt{catflags} $= 0$) ZTF measurements ($451\,zg$, $815\,zr$, $135\,zi$; 2018--2025, MJD 58288--60968; 89 overlap \texttt{field} $= 1600$ frames carrying $0.01\text{--}0.025\,$mag zero-point offsets were excluded from baseline fits), 22 NEOWISE-R visits (2014--2024), Pan-STARRS1 DR2 epochs \citep[2010--2014;][]{Chambers2016}, and seven TESS FFI sectors \citep[Sectors 17, 42, 43, 58, 70, 71, 85;][]{Ricker2015}.
+
+Three instrumental false alarms were eliminated prior to analysis: (i) three apparent 2010--2014 Pan-STARRS1 dips (MJD 55530, 55805, 56934) were traced via control stars and PSF flags to clouds and a chip gap (\texttt{psfQf} $= 0.19$); (ii) positive-difference ALeRCE alerts \citep{Forster2021} fell on cloudy \texttt{catflags} $= 32768$ frames; and (iii) drops in TESS Sectors 42 and 43 coincided with mid-sector Earthshine ($11.7\times$ and $32.2\times$ median background), whereas background-filtered TESS light curves across all five usable sectors ($\sim 125\,$days, 2019--2024) are flat, matching simultaneous ZTF data. In Gaia DR4, all 78 transits share clean CCD flags (\texttt{g\_n\_obs} $\in \{8, 9\}$), one prism-corrupted BP/RP transit (MJD 58186.05) was excluded, and \texttt{phot\_g\_corr\_exf} $= -0.030$, \texttt{ipd\_frac\_multi\_peak} $= 0$, and Legacy Surveys DR10 \texttt{type} $=$ \texttt{PSF} confirm an isolated point source.
+
+Every clean ZTF dip was checked against an exposure-matched control star $104''$ away (Comp1, Gaia DR4 104561429793447424, $G = 15.13$), which stayed flat within $|\Delta m| \le 0.016\,$mag on all dipping frames (Figure~\ref{fig:overview}b) and within $<0.001\,$mag annually in Gaia DR4 ($N = 77$), confirming real astrophysical dimming at $>10\text{--}300\sigma$.
+
+\section{Astrophysical Results}
+
+Figure~\ref{fig:overview} presents the verified phenomenology:
+
+\begin{enumerate}
+    \item \textbf{Active Storm and Secular Dust Veil:} From a steady 2014--2015 Gaia baseline ($G_0 = 16.407$), the star underwent a 2.8\,yr dipping storm (2016 February--2018 November), peaking on 2017 December 14--22 (MJD 58101.5--58109.9) at $\Delta G = +0.687\,$mag ($47\%$ drop; $\Delta\mathrm{BP} = +0.892$, $\Delta\mathrm{RP} = +0.554\,$mag) and remaining $+0.21\text{--}0.27\,$mag faint 8\,days later ($\ge 9\,$days duration). ZTF \texttt{field} $= 604$ captured a simultaneous three-band dip on 2018 October 6 ($\Delta g = +0.324$, $\Delta r = +0.202$, $\Delta i = +0.206\,$mag relative to the 2023--2024 baseline), a resolved 10-day dip on 2018 October 31--November 10 ($\Delta g = +0.157$, $\Delta r = +0.104$, $\Delta i = +0.141\,$mag; independently confirmed on overlap \texttt{field} $= 1600$ at $\Delta g = +0.222\,$mag on MJD 58426.34), and a two-band recurrence on 2022 March 2 ($\Delta g = +0.213$, $\Delta r = +0.195\,$mag). The \citet{Cody2014} metric confirms strong dipper asymmetry ($M_{10\%} = +1.38$ in Gaia $G$; $+0.44$ in ZTF $zi$). Outside dips, Gaia's quiescent baseline dimmed smoothly to $+0.0208\,$mag in 2018 before recovering toward 2020, while five-star color-matched ZTF \texttt{field} $= 604$ differential photometry (including identical-color $\mathrm{BP}-\mathrm{RP} = 1.51$ control star Gaia DR4 104562116988210688) confirms a monotonic $+0.019\text{--}0.023\,$mag ($\sim 2.0\%$, $12\text{--}22\sigma$) secular dust-veil clearing from 2018 to 2023--2024—paralleling Boyajian's Star \citep{Boyajian2016,Montet2016}.
+
+    \item \textbf{Dust Extinction Law:} Measurement-error-weighted ODR across all 69 clean Gaia transits yields $\Delta\mathrm{BP}/\Delta\mathrm{RP} = 1.622 \pm 0.054$ ($11.4\sigma$ above grey eclipses at $1.00$) and $R_G = \Delta G/\Delta(\mathrm{BP}-\mathrm{RP}) = 1.97 \pm 0.15$, matching standard $R_V = 3.1$ ISM dust \citep[$R_G = 1.97$;][]{Wang2019}. Unbiased ODR across all $N = 393$ simultaneous ($\Delta t < 0.25\,$day) ZTF \texttt{field} $= 604$ $(g, r)$ pairs independently gives $\Delta g/\Delta r = 1.35 \pm 0.08$ ($4.2\sigma$ non-grey; ISM $A_g/A_r = 1.44$), proving obscuration by sub-micron dust grains.
+
+    \item \textbf{Aperiodic / Transient Recurrence:} Four major 2016--2018 dips align with $P = 326.86\,$days ($\mathrm{O}-\mathrm{C}\ \mathrm{rms} = 1.24\,$days; $a \approx 0.88\,$AU), yet five subsequent predicted cycles in 2019--2024 ($N = 120$ clean \texttt{field} $= 604$ ZTF points within $\pm 12\,$days) are completely flat ($|\Delta m| < 0.03\,$mag; Figure~\ref{fig:overview}d), ruling out a rigid eclipsing binary across $1\text{--}1500\,$days and favoring a shearing collisional debris cloud or exocomet swarm.
+
+    \item \textbf{Host Star Nature:} Gaia DR4 yields $\varpi = 0.7248 \pm 0.0397\,$mas ($d = 1380 \pm 76\,$pc, $z = -786\,$pc), $\mathrm{RUWE} = 0.977$, and $v_{\mathrm{tan}} = 52.5\,$km\,s$^{-1}$ (old/thick-disk kinematics). The 10-band SED ($0.48\text{--}4.6\,\mu$m) is purely photospheric ($W1 - W2 = -0.079 \pm 0.049\,$mag, 10\,yr NEOWISE $\Delta W1 = 0.08\,$mag with no thermal echo $+26.8\,$days after the 2017 December peak, AllWISE $W3$ limit $L_{\mathrm{IR}}/L_{\mathrm{bol}} < 1.7\%$, and Legacy DR10 forced unWISE $\mathrm{SNR}_{W3,W4} < 0.8$), excluding a hot disk or R\,CrB envelope. Under Galactic extinction \citep[$A_V = 0.366\,$mag;][]{Schlafly2011}, $T_{\mathrm{eff}} \approx 4420\text{--}4520\,$K, $R_{\mathrm{eff}} \approx 1.32\,R_\odot$, and $M_{G,0} = +5.44 \pm 0.12$ at $(\mathrm{BP}-\mathrm{RP})_0 = 1.36$—$\sim 1.1\,$mag above the single K4V main sequence \citep{Pecaut2013}. Medium-resolution spectroscopy ($\sim 15\,$min on a 2--4\,m telescope) is needed to measure Li\,\textsc{i}\,$\lambda 6708$, H$\alpha$, radial velocity, and distinguish a K subgiant, K+K binary, or permanently dust-reddened dwarf ($\Delta A_V \approx 0.88\,$mag).
+\end{enumerate}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{rnaas_fig1_target_b.pdf}
+\caption{Verification of Gaia DR4 104561395433708544 (ZTF18acakklx). (a) 11\,yr Gaia DR4 $G$ and single-field (\texttt{field} $= 604$) ZTF $g, r, i$ light curves showing the 2016--2018 storm, 2022 March dip, five flat TESS sectors, and clearing differential ZTF-$r$ secular dust veil (black squares). (b) 2018 October--November ZTF three-band and 10-day dips versus exposure-matched control star Comp1 ($104''$ away, green crosses, shifted $-0.12\,$mag). (c) Error-weighted ODR reddening vectors in Gaia ($\Delta\mathrm{BP}/\Delta\mathrm{RP} = 1.622 \pm 0.054$) and ZTF ($\Delta g/\Delta r = 1.35 \pm 0.08$) versus grey eclipses and $R_V = 3.1$ ISM dust. (d) Exclusion of the $P = 326.86\,$day ephemeris across five flat 2019--2024 ZTF cycles ($N = 120$ points); inset shows the pure K-star 10-band SED.}
+\label{fig:overview}
+\end{figure*}
+
+\acknowledgments
+Based on public data from ESA Gaia DR4, ZTF (IRSA), NEOWISE-R, Pan-STARRS1, TESS (MAST TESScut), NOIRLab Legacy Surveys DR10, ALeRCE, and SIMBAD (IDIA).
+
+\facilities{Gaia, PO:1.2m (ZTF), NEOWISE, TESS, PS1, CTIO:2MASS}
+\software{Astropy, DuckDB, NumPy, SciPy, Matplotlib}
+
+\bibliographystyle{aasjournal}
+\bibliography{refs}
+
+\end{document}

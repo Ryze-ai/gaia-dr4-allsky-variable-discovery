@@ -1,0 +1,66 @@
+{
+  "source_id": 104561395433708544,
+  "region": "002",
+  "track": "DEEP_DIPPER",
+  "ra": 31.741387742599397,
+  "dec": 25.05221869198142,
+  "gaia_dr4_summary": {
+    "g_mag": 16.445068359375,
+    "bp_rp": 1.5359649658203125,
+    "parallax": 0.7248243514793653,
+    "plx_snr": 18.26387596130371,
+    "ruwe": 0.9773207902908325,
+    "range_g": 0.632560670375824,
+    "range_bp": 0.8336963057518005,
+    "range_rp": 0.5143942832946777,
+    "skew_g": 3.0561981201171875,
+    "abbe_g": 0.22216883301734924,
+    "r_bp_rp": 0.9768921136856079,
+    "scan_sig24": 5.759927272796631,
+    "corr_exf": -0.030215565115213394,
+    "vari_class": null,
+    "in_vari_agn": false,
+    "in_vari_yso": false,
+    "in_science_alerts": false,
+    "ap_class_ir": {
+      "classlabel_dsc_joint": "unclassified",
+      "classprob_dsc_combmod_quasar": 1.0099527e-13,
+      "classprob_dsc_combmod_galaxy": 4.9283373e-12,
+      "classprob_dsc_combmod_star": 1.0
+    },
+    "n_epoch_phot": 78,
+    "n_epoch_xp": 0,
+    "xp_gates_bp": [],
+    "xp_gates_rp": []
+  },
+  "neowise_10yr": {
+    "n_visits": 22,
+    "w1_med": 13.8085,
+    "w2_med": 13.936,
+    "w1_w2_med": -0.11549999999999994,
+    "dw1": 0.08050000000000068,
+    "dw2": 0.2814999999999994,
+    "dw1_w2": 0.25849999999999973,
+    "corr_gaiaG_neowiseW1": 0.11206558082490342,
+    "corr_gaiaG_neowiseW2": 0.26517874631348515
+  },
+  "ztf_optical": {
+    "n_points": 1490,
+    "bands": {
+      "zr": 840,
+      "zg": 467,
+      "zi": 183
+    }
+  },
+  "external_crossmatch": {
+    "desi_dr1": {},
+    "ned_matches": []
+  },
+  "skeptic_artifact_flags": {
+    "n_neighbors_within_10arcsec": 0,
+    "n_neighbors_within_4arcsec": 0,
+    "has_brighter_neighbor_within_4arcsec": false,
+    "mixed_xp_gates": false,
+    "high_ruwe": false
+  }
+}

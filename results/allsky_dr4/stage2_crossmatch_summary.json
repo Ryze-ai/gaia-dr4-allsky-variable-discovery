@@ -1,0 +1,63 @@
+{
+  "n_clean_allsky": 1824,
+  "n_in_vsx": 996,
+  "n_in_simbad": 868,
+  "n_in_gcvs": 105,
+  "n_known_any": 1224,
+  "n_dr3_id_splits_allsky": 16,
+  "n_allwise_matched": 1071,
+  "n_2mass_matched": 1594,
+  "n_uncataloged_total": 600,
+  "n_uncataloged_high_lat": 85,
+  "n_uncataloged_low_lat": 515,
+  "uncataloged_by_track": {
+    "SMOOTH_SECULAR_OTHER": 377,
+    "LOW_LAT_DIPPER": 115,
+    "OUTBURSTER_ERUPTIVE": 62,
+    "COLOR_ASYM_MUTATOR": 28,
+    "DEEP_STATE_SWITCH": 10,
+    "HIGH_LAT_DIPPER": 8
+  },
+  "uncataloged_high_lat_by_track": {
+    "SMOOTH_SECULAR_OTHER": 57,
+    "OUTBURSTER_ERUPTIVE": 17,
+    "HIGH_LAT_DIPPER": 8,
+    "COLOR_ASYM_MUTATOR": 3
+  },
+  "uncataloged_no_ir_excess_high_lat_dippers": 7,
+  "known_vsx_top_types": {
+    "RS": 231,
+    "YSO": 80,
+    "VAR": 77,
+    "NL/VY": 50,
+    "BE|GCAS|SDOR|WR": 47,
+    "GCAS": 39,
+    "SR": 39,
+    "ROT": 39,
+    "L": 32,
+    "E": 30,
+    "CV": 29,
+    "UXOR": 19,
+    "NL/VY:": 16,
+    "EB": 13,
+    "UG": 12
+  },
+  "known_simbad_top_otypes": {
+    "*": 118,
+    "V*": 104,
+    "Y*?": 74,
+    "EB*": 73,
+    "LP*": 67,
+    "CV*": 60,
+    "RS*": 56,
+    "HS?": 38,
+    "Em*": 37,
+    "LP?": 26,
+    "BLL": 19,
+    "Y*O": 17,
+    "Or*": 16,
+    "No*": 12,
+    "Sy1": 11
+  },
+  "elapsed_s": 267.6
+}

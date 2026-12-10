@@ -1,0 +1,2 @@
+ra,dec,clon,clat,err_maj,err_min,err_ang,designation,j_m,j_cmsig,j_msigcom,j_snr,h_m,h_cmsig,h_msigcom,h_snr,k_m,k_cmsig,k_msigcom,k_snr,ph_qual,rd_flg,bl_flg,cc_flg,ndet,gal_contam,mp_flg,hemis,xdate,scan,glon,glat,a,dist_opt,phi_opt,b_m_opt,vr_m_opt,nopt_mchs,ext_key,dist,angle,j_h,h_k,j_k
+31.741371,25.052195,02h06m57.93s,25d03m07.90s,0.07,0.07,90,02065792+2503079,14.576,0.03,0.032,53.3,13.945,0.041,0.042,39.4,13.859,0.046,0.047,30.8,AAA,222,111,0,666655,0,0,n,1999-11-24,73,143.833,-34.735,U,0.4,54,17.7,16.1,1,null,0.109274,214.547453,0.631,0.086,0.717
