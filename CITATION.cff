@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Gaia DR4 All-Sky Variable Star & Dust Dipper Discovery Pipeline"
+message: "If you use this software, catalog, or archival data products in your research, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Xu
+    given-names: Ruizhe
+    affiliation: Independent Researcher
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/Ryze-ai/gaia-dr4-allsky-variable-discovery"
+abstract: >-
+  An end-to-end streaming multi-survey astronomical discovery and verification
+  pipeline mining all 1,788 adaptive HEALPix partitions (403,061,676 VariSummary
+  sources) of ESA Gaia Data Release 4 (DR4), cross-validated against ZTF,
+  NEOWISE-R, AllWISE, 2MASS, Pan-STARRS1, TESS, NOIRLab Legacy Surveys DR10,
+  AAVSO VSX, GCVS, SIMBAD, ASAS-SN, ALeRCE, and NASA NED. Identifies 57 verified
+  uncataloged Galactic variable stars (39 Gold, 18 Silver; 24/24 ZTF-confirmed
+  within northern-sky coverage), including the flagship high-Galactic-latitude
+  Boyajian-like K-type dust dipper Gaia DR4 104561395433708544 (ZTF18acakklx).
+keywords:
+  - Gaia DR4
+  - Variable stars
+  - Dust dippers
+  - Circumstellar dust
+  - Boyajian's Star
+  - ZTF
+  - NEOWISE
+  - TESS
+  - Time-domain astronomy
+  - Astrophysics
